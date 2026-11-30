@@ -121,4 +121,4 @@ Connect this Actor directly before your OpenAI / Anthropic or Supabase Vector st
 
 ---
 
-*Last Automated Maintenance: 2026-11-23*
+*Last Automated Maintenance: 2026-11-30*

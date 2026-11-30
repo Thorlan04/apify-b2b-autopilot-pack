@@ -119,4 +119,4 @@ curl -X POST "https://api.apify.com/v2/acts/your-username~eu-b2b-compliance-audi
 
 ---
 
-*Last Automated Maintenance: 2026-11-23*
+*Last Automated Maintenance: 2026-11-30*
